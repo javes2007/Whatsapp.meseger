@@ -1,0 +1,1 @@
+{"name":"whatsapp-messenger","version":"0.1.0","private":true,"packageManager":"pnpm@9.15.0","scripts":{"dev:api":"pnpm --filter @messenger/api start:dev","dev:web":"pnpm --filter @messenger/web dev","dev:mobile":"pnpm --filter @messenger/mobile start","build":"pnpm -r build","typecheck":"pnpm -r typecheck"}}
